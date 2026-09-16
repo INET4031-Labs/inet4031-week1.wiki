@@ -60,7 +60,7 @@ Settings → System → About → look at "System type." You're looking for **x6
 
 In your Google Docs, write down your answer to the following question. If you're unsure, we encourage you to check outside sources for all of the questions!
 
-**Discussion Q1:** Two students in the same room, same lab, same instructions, can end up needing completely different files depending on hardware they didn't choose. Where else in IT work does "the platform you happen to be on" quietly change what the correct procedure even is? Can you think of a case from an internship, job, or even just your own devices?
+> **Discussion Q1:** Two students in the same room, same lab, same instructions, can end up needing completely different files depending on hardware they didn't choose. Where else in IT work does "the platform you happen to be on" quietly change what the correct procedure even is? Can you think of a case from an internship, job, or even just your own devices?
 
 ---
 
