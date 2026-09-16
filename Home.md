@@ -203,6 +203,8 @@ Screenshots showing:
 
 Plus answers to the discussion questions above.
 
+Submit your Google Doc into the corresponding Lab Assignment in Canvas.
+
 ---
 
 ## Preparing for Next Week
