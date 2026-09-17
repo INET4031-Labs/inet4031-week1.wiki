@@ -16,20 +16,20 @@ This VM is the box you will keep using all semester. Treat this setup like you'r
 
 | Term | What it means |
 |------|----------------|
-| **VM (Virtual Machine)** | A full computer that runs inside your real computer, in software. It has its own operating system, storage, and network settings, separate from your actual laptop. |
+| **VM (Virtual Machine)** | A full computer that runs inside your real computer, in software. It has its own operating system, storage, and network settings, separate from your actual device. |
 | **Hypervisor** | The software that creates and runs VMs. VirtualBox is the hypervisor you're installing in this lab. |
 | **ISO** | A single file that's an exact copy of an installation disc. You "boot" a VM from an ISO the same way you'd boot a real computer from a USB installer. |
 | **GUI (Graphical User Interface)** | The visual, point-and-click desktop most operating systems have. Ubuntu Server has none, you interact with it entirely through typed commands. |
 | **CLI (Command Line)** | The text-only interface you use instead of a GUI, typing commands and reading text output. This is how you'll interact with your VM all semester. |
 | **CPU** | Short for Central Processing Unit, basically how many processor "cores" you're giving your VM to work with. |
 | **RAM / Memory** | Short-term working memory your VM uses while it's running. More RAM means it can comfortably run more things at once without slowing down or crashing. |
-| **VDI (Virtual Disk Image)** | The file format VirtualBox uses to store your VM's hard drive as a single file on your actual laptop. |
+| **VDI (Virtual Disk Image)** | The file format VirtualBox uses to store your VM's hard drive as a single file on your actual computer. |
 | **x86-64 / amd64** | The standard 64-bit processor architecture used by Intel and AMD chips. Ubuntu calls this architecture "amd64" on its download page. |
 | **ARM64 / arm64** | A different processor architecture used by Apple Silicon chips (M1/M2/M3/M4) and some other devices. A VM built for x86-64 will not run on ARM64 hardware, and vice versa. |
 | **LTS (Long-Term Support)** | An operating system release that gets years of updates and security patches, instead of being phased out after a few months. Ubuntu Server LTS releases are the stable, recommended choice for real servers. |
-| **NAT (Network Address Translation)** | The default way VirtualBox connects your VM to the internet. Your VM can reach out to the internet, but nothing outside your laptop can reach in, unless you explicitly open a path with port forwarding. |
-| **Port Forwarding** | A rule that says "traffic hitting this port on my laptop should be redirected to this port inside the VM." It's how you get through NAT's default do-not-enter-from-outside behavior for one specific service, like SSH. |
-| **SSH (Secure Shell)** | A secure way to remotely log into and control another computer's command line over a network, in this case, your VM, from your own laptop's terminal. |
+| **NAT (Network Address Translation)** | The default way VirtualBox connects your VM to the internet. Your VM can reach out to the internet, but nothing outside your computer can reach in, unless you explicitly open a path with port forwarding. |
+| **Port Forwarding** | A rule that says "traffic hitting this port on my computer should be redirected to this port inside the VM." It's how you get through NAT's default do-not-enter-from-outside behavior for one specific service, like SSH. |
+| **SSH (Secure Shell)** | A secure way to remotely log into and control another computer's command line over a network, in this case, your VM, from your own computer's terminal. |
 | **OpenSSH** | The actual software that runs on your VM and listens for incoming SSH connections. Without it installed and running, SSH has nothing to connect to. |
 | **IP Address** | The numeric address a device uses to identify itself on a network, similar to a street address for a house. |
 
@@ -147,7 +147,7 @@ Right now the VM can reach the internet, but nothing outside the VM can reach it
 
 <img width="558" height="349" alt="image" src="https://github.com/user-attachments/assets/373a0365-3971-4fda-b1c3-2951bd243b69" />
 
-This maps port 2222 on your own laptop to port 22 (the guest's SSH port) inside the VM. Guest port stays the standard 22; host port is 2222 so it doesn't collide with anything your own machine might already be using on port 22.
+This maps port 2222 on your own computer to port 22 (the guest's SSH port) inside the VM. Guest port stays the standard 22; host port is 2222 so it doesn't collide with anything your own machine might already be using on port 22.
 
 **Take a screenshot of your port forwarding rule configured and paste it into your Google Docs.**
 
@@ -155,7 +155,7 @@ Boot the VM back up.
 
 In your Google Docs, write down your answer to the following question.
 
-> **Discussion Q5:** Your SSH connection only works from your own laptop right now, because it's going through a NAT rule that only exists on your machine. If this VM were a real team server that three other people also needed to reach, what would have to change about this network setup? Why do you think most companies don't just port-forward every internal server out to the open internet the way you just did for yourself?
+> **Discussion Q5:** Your SSH connection only works from your own computer right now, because it's going through a NAT rule that only exists on your machine. If this VM were a real team server that three other people also needed to reach, what would have to change about this network setup? Why do you think most companies don't just port-forward every internal server out to the open internet the way you just did for yourself?
 
 ---
 
