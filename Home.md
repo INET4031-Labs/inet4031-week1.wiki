@@ -94,6 +94,8 @@ Match the ISO architecture to your host:
 
 Download it and store it somewhere in your computer. You'll eventually use this file to configure a VM with Ubuntu Server, but we'll get to that soon.
 
+In your Google Docs, write down your answer to the following question.
+
 > **Discussion Q3:** Ubuntu ships a new LTS (Long-term Support) release roughly every two years and supports each one for years afterward, rather than pushing everyone to the newest release immediately. Non-LTS releases only get 9 months of support versus the years for LTS. Why would a server distro (distribution) optimize for that kind of stability instead of shipping the latest features as fast as possible?
 
 ---
@@ -117,6 +119,8 @@ Start the VM and walk through the Ubuntu Server installer: language, keyboard la
 <img width="1003" height="635" alt="image" src="https://github.com/user-attachments/assets/96b85f0d-0680-4e0a-a897-32e89506f315" />
 
 Let the install finish and reboot. It may take a second for it to finish the installation. You should land at a plain text login prompt, no desktop, no GUI. That's expected.
+
+In your Google Docs, write down your answer to the following question.
 
 > **Discussion Q4:** You just installed a full operating system without ever seeing a desktop or using a mouse. What are the benefits of not having a desktop GUI attached to the server? Why might teams opt for this instead of using the desktop version of a distro?
 
@@ -148,6 +152,8 @@ This maps port 2222 on your own laptop to port 22 (the guest's SSH port) inside 
 **Take a screenshot of your port forwarding rule configured and paste it into your Google Docs.**
 
 Boot the VM back up.
+
+In your Google Docs, write down your answer to the following question.
 
 > **Discussion Q5:** Your SSH connection only works from your own laptop right now, because it's going through a NAT rule that only exists on your machine. If this VM were a real team server that three other people also needed to reach, what would have to change about this network setup? Why do you think most companies don't just port-forward every internal server out to the open internet the way you just did for yourself?
 
